@@ -9,7 +9,7 @@ import { bookFromFiles, bookFromUrl, filesFromInput, filesFromDrop, renderTarget
 import { wcSupport, WcRecorder } from './recorder-wc.js';
 import { runPerfCheck } from './perf-check.js';
 
-const VERSION = '0.7.2';
+const VERSION = '0.7.3';
 const q = new URLSearchParams(location.search);
 const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
