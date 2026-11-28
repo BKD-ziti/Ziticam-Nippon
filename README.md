@@ -10,7 +10,7 @@ Open a chapter, put the noodle where you want it, hit record, and talk. The vide
 
 ### [Open ZitiCam Nippon](https://bkd-ziti.github.io/Ziticam-Nippon/)
 
-![version 0.7.2](https://img.shields.io/badge/version-0.7.2-e8b45a?style=flat-square)
+![version 0.7.3](https://img.shields.io/badge/version-0.7.3-e8b45a?style=flat-square)
 ![runs on phone and PC](https://img.shields.io/badge/runs_on-phone_and_PC-c8432b?style=flat-square)
 ![works offline](https://img.shields.io/badge/works-offline-7fbf6a?style=flat-square)
 ![nothing uploaded](https://img.shields.io/badge/nothing-uploaded-b49f84?style=flat-square)
@@ -281,6 +281,7 @@ Run it locally with any static server, e.g. `python3 -m http.server`, then open 
 - [x] **v0.7:** the ziti gets a head, neck and body, and pops up out of a plate of ziti that moves with you
 - [x] **v0.7.1:** the plate at half the cost, a Plate / Classic switch in Layout, and a built-in performance check
 - [x] **v0.7.2:** a smooth spine with no neck crease; the body follows about half of the head and the plate the least, trailing without bouncing
+- [x] **v0.7.3:** a shorter body: the plate sits closer under the head
 - [ ] chapter markers: tap as you record, get timestamps for the video description
 - [ ] intro and outro cards with the series title, in BKDziti styling
 - [ ] spotlight: dim everything but the panel you're talking about
